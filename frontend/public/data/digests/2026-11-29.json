@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "digest_date": "2026-11-29",
+    "source": "pubmed",
+    "source_id": "43078790",
+    "original_title": "Chronological Clinicopathological Evolution of Acquired Idiopathic Generalized Anhidrosis Following COVID-19 With Concurrent Diffuse Alopecia and Erythroderma.",
+    "title_ja": "COVID-19後に赤皮症を伴う全身無汗症が進行した症例の報告",
+    "summary_ja": "COVID-19感染後に赤皮症や脱毛が見られ、全身で汗が出なくなる「無汗症」という状態が長期間続いた50歳の男性の症例が報告されました。この方はステロイド治療が行われたものの無汗症は改善せず、長期間にわたる経過観察が必要でした。これは非常に稀な状態で、COVID-19が皮膚や汗腺にどのように影響するかを示唆しています。魚鱗癬患者にも、このような皮膚の症状が関連する場合があるため、注意が必要です。",
+    "category": "研究論文",
+    "relevance_score": 0.7,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43078790/",
+    "published_date": "2026-11-24",
+    "curation_reasoning": "COVID-19感染後に皮膚症状が悪化したケースは、魚鱗癬患者にとっても考慮すべき事例であり、関心を持つ価値があります。",
+    "drugs_json": "[]",
+    "patient_insight": "COVID-19感染後の皮膚症状の悪化に関する報告です。感染後に皮膚異常が現れた場合、主治医に相談してみてください。他の皮膚疾患を持つ方も、注意深く観察することが重要です。",
+    "deadline": "",
+    "action_required": 0,
+    "created_at": "2026-11-29 02:57:19",
+    "slug": "c545d355983701a1",
+    "themes": [
+      "heat",
+      "infection"
+    ]
+  },
+  {
+    "id": 2,
+    "digest_date": "2026-11-29",
+    "source": "clinical_trials",
+    "source_id": "NCT03047369",
+    "original_title": "The Myelin Disorders Biorepository Project and Global Leukodystrophy Initiative Clinical Trials Network",
+    "title_ja": "髄鞘疾患生体資料バイオレポジトリプロジェクトおよびグローバル白質ジストロフィーイニシアチブ試験ネットワーク",
+    "summary_ja": "髄鞘疾患に関する研究を支えるための生体資料バイオレポジトリ計画が世界規模で進行中です。これには白質ジストロフィー患者からの臨床データと生物学的サンプルの収集が含まれ、将来的な臨床試験や診断ツールの改善に寄与することが期待されています。特に遺伝的要因の解明やバイオマーカーの開発が進められています。魚鱗癬とは異なるものの、同様に遺伝性の皮膚疾患には学びがあります。",
+    "category": "研究論文",
+    "relevance_score": 0.5,
+    "url": "https://clinicaltrials.gov/study/NCT03047369",
+    "published_date": "2026-11-12",
+    "curation_reasoning": "遺伝病の検査技術やバイオマーカーの進展は、将来的に魚鱗癬などの希少疾患の治療に新たな可能性を提供します。",
+    "drugs_json": "[]",
+    "patient_insight": "遺伝性疾患の研究に関する内容です。現時点で直接関係はありませんが、今後の治験や技術の進展において影響がある可能性があります。新しい情報が得られた場合は、主治医に相談してみてください。",
+    "deadline": "",
+    "action_required": 0,
+    "created_at": "2026-11-29 02:57:19",
+    "slug": "16aaa6bd5566535d",
+    "themes": []
+  }
+]

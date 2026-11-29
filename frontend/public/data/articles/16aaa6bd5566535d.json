@@ -1,0 +1,21 @@
+{
+  "id": 2,
+  "digest_date": "2026-11-29",
+  "source": "clinical_trials",
+  "source_id": "NCT03047369",
+  "original_title": "The Myelin Disorders Biorepository Project and Global Leukodystrophy Initiative Clinical Trials Network",
+  "title_ja": "髄鞘疾患生体資料バイオレポジトリプロジェクトおよびグローバル白質ジストロフィーイニシアチブ試験ネットワーク",
+  "summary_ja": "髄鞘疾患に関する研究を支えるための生体資料バイオレポジトリ計画が世界規模で進行中です。これには白質ジストロフィー患者からの臨床データと生物学的サンプルの収集が含まれ、将来的な臨床試験や診断ツールの改善に寄与することが期待されています。特に遺伝的要因の解明やバイオマーカーの開発が進められています。魚鱗癬とは異なるものの、同様に遺伝性の皮膚疾患には学びがあります。",
+  "category": "研究論文",
+  "relevance_score": 0.5,
+  "url": "https://clinicaltrials.gov/study/NCT03047369",
+  "published_date": "2026-11-12",
+  "curation_reasoning": "遺伝病の検査技術やバイオマーカーの進展は、将来的に魚鱗癬などの希少疾患の治療に新たな可能性を提供します。",
+  "drugs_json": "[]",
+  "patient_insight": "遺伝性疾患の研究に関する内容です。現時点で直接関係はありませんが、今後の治験や技術の進展において影響がある可能性があります。新しい情報が得られた場合は、主治医に相談してみてください。",
+  "deadline": "",
+  "action_required": 0,
+  "created_at": "2026-11-29 02:57:19",
+  "slug": "16aaa6bd5566535d",
+  "themes": []
+}
