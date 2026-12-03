@@ -1,0 +1,21 @@
+{
+  "id": 2,
+  "digest_date": "2026-12-04",
+  "source": "google_news:Dermatology Times",
+  "source_id": "217b3ec628e4eeec",
+  "original_title": "FDA Approves Upadacitinib for Vitiligo: What Dermatologists Should Know - Dermatology Times",
+  "title_ja": "FDA、尋常性白斑治療薬ウパダシチニブを承認：皮膚科医が知るべきこと",
+  "summary_ja": "尋常性白斑（皮膚の色が失われる病気）に対する治療薬として、ウパダシチニブがFDAによって承認されました。この薬は、体内の免疫機能を調整し、皮膚の炎症を和らげる働きをします。魚鱗癬の患者さんにとって、このような免疫系をターゲットとする新薬の承認は、将来的に類似した治療法が魚鱗癬にも応用される可能性を示しています。このニュースは、新しい治療の選択肢が増える希望をもたらしますが、現時点で魚鱗癬に直結する治療とは言えません。",
+  "category": "関連疾患からの知見",
+  "relevance_score": 0.7,
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaU5hOHZxdUFCOHMwa3NJOUFYSERoZXJRVE9NcjRqR3EyWmZOaEFkLTl6UHVwemxsMXV5LThTbkVzajFSR1ZaQVc3blpQNmprR3BIMlhYUzYwNVZYUTBJZ3JWU1lhT0c3ZjlMaHdJQTZ4Z3A0aTdlVktZeml0TElDMXNFOTVvMVNBZlROdEQzVzBOcHpwNTFjVE4xSlV0TnV3cnY2UUMyNA?oc=5",
+  "published_date": "2026-12-02",
+  "curation_reasoning": "尋常性白斑の新薬承認により、魚鱗癬にも応用され得る治療法が増える可能性があります。",
+  "drugs_json": "[{\"drug_name\": \"ウパダシチニブ（Upadacitinib）\", \"ingredients\": \"ウパダシチニブ\", \"description\": \"免疫系を調整し、炎症を和らげる薬。\"}]",
+  "patient_insight": "成人が対象の治療薬です。この薬がどのように魚鱗癬にも応用できるか、主治医に相談してみるとよいでしょう。",
+  "deadline": "",
+  "action_required": 0,
+  "created_at": "2026-12-03 21:27:29",
+  "slug": "27a1b58b0ec40f74",
+  "themes": []
+}

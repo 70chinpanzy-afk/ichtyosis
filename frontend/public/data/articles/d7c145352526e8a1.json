@@ -1,0 +1,21 @@
+{
+  "id": 1,
+  "digest_date": "2026-12-04",
+  "source": "pubmed",
+  "source_id": "43090827",
+  "original_title": "Meibomian Gland Dysfunction and Inflammatory Ocular Surface Changes Associated with Chronic Dermatoses.",
+  "title_ja": "慢性皮膚疾患と関連する眼の炎症：マイボーム腺機能不全について",
+  "summary_ja": "この研究は、慢性皮膚疾患が目の炎症に与える影響を調査したものです。特に、マイボーム腺という目の油を分泌する腺の機能不全が、目の乾燥や炎症につながることが分かっています。研究は、慢性皮膚疾患を持つ多くの患者がこの影響を受けていることを示唆しています。このような目の問題は、皮膚疾患の症状を抱える方にとっても注意が必要です。魚鱗癬の患者さんにも目の乾燥や炎症が見られる場合があり、早めの検査と治療が大切になるでしょう。",
+  "category": "関連疾患からの知見",
+  "relevance_score": 0.7,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43090827/",
+  "published_date": "2026-11-10",
+  "curation_reasoning": "慢性皮膚疾患が目の問題に与える影響についての知見を深める記事で、魚鱗癬患者にも関与しうるため。",
+  "drugs_json": "[]",
+  "patient_insight": "慢性皮膚疾患を持つ方への報告です。もし目の乾燥や炎症がある場合は、目の検査を受けて治療の相談をすることをお勧めします。",
+  "deadline": "",
+  "action_required": 0,
+  "created_at": "2026-12-03 21:27:29",
+  "slug": "d7c145352526e8a1",
+  "themes": []
+}
