@@ -1,0 +1,23 @@
+{
+  "id": 1,
+  "digest_date": "2026-12-04",
+  "source": "pubmed",
+  "source_id": "43115528",
+  "original_title": "Erythrodermic Pemphigus Foliaceus Misdiagnosed as Psoriasis With Clinical Worsening After Vunakizumab: A Case Report.",
+  "title_ja": "赤皮症型天疱瘡が乾癬と誤診され治療悪化: Vunakizumab投与後の症例報告",
+  "summary_ja": "特定の皮膚疾患である赤皮症型天疱瘡が、時に似た症状を持つ乾癬と誤診されることがあります。この報告では、誤診によりIL-17A標的療法が不適切に選択された結果、症状が悪化したケースを紹介しています。診断を確定するためには、詳細な組織学的検査と血清学的検査、および免疫蛍光法が推奨されます。魚鱗癬の患者さんにも、このような類似症例を避けるために知識を持っておくことは役立ちます。",
+  "category": "関連疾患からの知見",
+  "relevance_score": 0.7,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43115528/",
+  "published_date": "2026 Dec",
+  "curation_reasoning": "赤皮症型天疱瘡は魚鱗癬と同様に診断が難しい皮膚疾患です。診断、および治療の過程で誤診を防ぐための知識として役立ちます。",
+  "drugs_json": "[{\"drug_name\": \"Vunakizumab（ヴナキズマブ）\", \"ingredients\": \"\", \"description\": \"IL-17Aという免疫反応の分子をターゲットにする治療薬\"}]",
+  "patient_insight": "皮膚の病気で誤診が疑われる場合、特に皮膚の見た目が似ているときには、追加の検査について主治医と相談することが重要です。適切な診断を得るために、血清学的検査や組織検査を取り入れることを検討してください。",
+  "deadline": "",
+  "action_required": 0,
+  "created_at": "2026-12-04 11:00:15",
+  "slug": "c664634cb53d4627",
+  "themes": [
+    "mental"
+  ]
+}
