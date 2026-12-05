@@ -1,0 +1,23 @@
+{
+  "id": 2,
+  "digest_date": "2026-12-05",
+  "source": "google_news:L'Officiel Philippines",
+  "source_id": "135c933ef91954ca",
+  "original_title": "How You Can Manage Your Eczema-Prone Skin with the Right Moisturizer - L'Officiel Philippines",
+  "title_ja": "湿疹肌に適した保湿剤の選び方",
+  "summary_ja": "この記事は、湿疹のある肌に適した保湿剤の選び方について説明しています。肌の乾燥や炎症を防ぐために、自分に合った保湿剤を選ぶことが大切です。魚鱗癬の方にも、皮膚をより良く保つための参考になるかもしれません。適切な保湿剤を使うことで、症状の悪化を防ぎやすくなります。",
+  "category": "ケア・対処法",
+  "relevance_score": 0.75,
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU0tOTG1yMjJiemdRd3pUNlV5Q2lLOEtmSF9KZ1VuSGJ5SVo0ZFhqWTM0eTBHNzJsNVhibll0Y3VDRDVQdGhPbWRVYk5qdFdpSVFSUE1uZHB6TUYyWDdLMFpsb0IwQUpNTThuSk5BdFotMXgwSVRTNGhfMEdjeVJRczBkTUo?oc=5",
+  "published_date": "2026-12-02",
+  "curation_reasoning": "湿疹ケアに関する情報は、魚鱗癬の患者さんにも皮膚の保湿ケアとして役立ちます。",
+  "drugs_json": "[{\"drug_name\": \"保湿剤（Moisturizer）\", \"ingredients\": \"成分は記事で特定されていません\", \"description\": \"肌の乾燥を防ぎ、保湿を維持するための製品です。\"}]",
+  "patient_insight": "湿疹や魚鱗癬のケアに関心のある方向けの記事です。どの保湿剤が最適か、主治医に相談して選び方を検討してみてください。",
+  "deadline": "",
+  "action_required": 0,
+  "created_at": "2026-12-05 03:31:39",
+  "slug": "d0cb819c930b5ad5",
+  "themes": [
+    "moisturizer"
+  ]
+}

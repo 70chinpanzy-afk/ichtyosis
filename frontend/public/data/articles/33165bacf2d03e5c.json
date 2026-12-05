@@ -1,0 +1,23 @@
+{
+  "id": 3,
+  "digest_date": "2026-12-05",
+  "source": "google_news:Fierce Pharma",
+  "source_id": "a7942ebbce7ea6f0",
+  "original_title": "Incyte, after 1st povorcitinib nod in Europe, takes ph. 3 prurigo nodularis win to FDA - Fierce Pharma",
+  "title_ja": "Incyteがpovorcitinibの第3相試験の成功をFDAに提出",
+  "summary_ja": "この記事では、Incyte社が開発中の薬povorcitinibについて、第3相試験で良好な結果を得たことが紹介されています。この薬は、かゆみを伴う皮膚疾患の治療に使われ、魚鱗癬の患者さんにも将来的に役立つ可能性があります。新しい治療法の開発は、患者さんの生活の質を向上させる希望となります。",
+  "category": "新薬・治療法",
+  "relevance_score": 0.7,
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWHlveXhCTHhLVDYzSzdnVXF4R1ZxMThvWmZhS3liM3h0QWxNZmhzei1KSkg2Y3VqR0t2N1lUZWd1cWVfeTZlZ1ExT1FIdFhjaC1uMVBQaDYxVGJscnhvSFlKaFQyZFBZVVdCVTFGTTdyZjJ1MG43cklzNHM2T3R4ZXNEOGEzLUJ0N3NpMmJZdWp2Tl9VdkJhUWd5dkhJWUxmdm5XQzZjVW5lWmNtSVkxMmViZw?oc=5",
+  "published_date": "2026-12-03",
+  "curation_reasoning": "新しい治療薬は、魚鱗癬に関連する皮膚疾患の症状軽減に役立つ可能性があります。",
+  "drugs_json": "[{\"drug_name\": \"povorcitinib\", \"ingredients\": \"情報なし\", \"description\": \"かゆみを伴う皮膚疾患の治療を目的とした薬です。\"}]",
+  "patient_insight": "成人向けの新しい治療薬の情報です。同様の薬が子ども向けにも開発される可能性があるかどうか、次の診察で主治医に確認してみるとよいでしょう。",
+  "deadline": "",
+  "action_required": 0,
+  "created_at": "2026-12-05 03:31:39",
+  "slug": "33165bacf2d03e5c",
+  "themes": [
+    "itch"
+  ]
+}

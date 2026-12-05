@@ -1,0 +1,23 @@
+{
+  "id": 1,
+  "digest_date": "2026-12-05",
+  "source": "pubmed",
+  "source_id": "43134904",
+  "original_title": "A severe case of ABCA12-nEDD (formerly known as harlequin ichthyosis) associated with a homozygous",
+  "title_ja": "ABCA12変異による重度の魚鱗癬の症例",
+  "summary_ja": "この症例報告は、ABCA12という遺伝子に変異があるために起こる重度の魚鱗癬について述べています。この遺伝子は皮膚を作るために重要で、変異があると皮膚が正常に成長しません。この報告は、患者の具体的な症状や治療経過を詳しく記載しています。こうした情報は、同様の症状を持つ方々の治療方針を考える際に参考になります。",
+  "category": "研究論文",
+  "relevance_score": 1.0,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43134904/",
+  "published_date": "2026 Dec",
+  "curation_reasoning": "ABCA12変異は重度の魚鱗癬に関連しており、同様の症状を持つ患者にとって重要な情報となるため。",
+  "drugs_json": "[]",
+  "patient_insight": "ABCA12遺伝子変異による魚鱗癬がテーマです。遺伝子背景が関係する症状のため、遺伝カウンセリングの可能性について主治医に相談してみると良いかもしれません。",
+  "deadline": "",
+  "action_required": 0,
+  "created_at": "2026-12-05 03:31:39",
+  "slug": "c9a7f9b6ae2322eb",
+  "themes": [
+    "adult"
+  ]
+}

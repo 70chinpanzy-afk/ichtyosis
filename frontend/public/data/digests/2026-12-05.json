@@ -1,0 +1,71 @@
+[
+  {
+    "id": 1,
+    "digest_date": "2026-12-05",
+    "source": "pubmed",
+    "source_id": "43134904",
+    "original_title": "A severe case of ABCA12-nEDD (formerly known as harlequin ichthyosis) associated with a homozygous",
+    "title_ja": "ABCA12変異による重度の魚鱗癬の症例",
+    "summary_ja": "この症例報告は、ABCA12という遺伝子に変異があるために起こる重度の魚鱗癬について述べています。この遺伝子は皮膚を作るために重要で、変異があると皮膚が正常に成長しません。この報告は、患者の具体的な症状や治療経過を詳しく記載しています。こうした情報は、同様の症状を持つ方々の治療方針を考える際に参考になります。",
+    "category": "研究論文",
+    "relevance_score": 1.0,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134904/",
+    "published_date": "2026 Dec",
+    "curation_reasoning": "ABCA12変異は重度の魚鱗癬に関連しており、同様の症状を持つ患者にとって重要な情報となるため。",
+    "drugs_json": "[]",
+    "patient_insight": "ABCA12遺伝子変異による魚鱗癬がテーマです。遺伝子背景が関係する症状のため、遺伝カウンセリングの可能性について主治医に相談してみると良いかもしれません。",
+    "deadline": "",
+    "action_required": 0,
+    "created_at": "2026-12-05 03:31:39",
+    "slug": "c9a7f9b6ae2322eb",
+    "themes": [
+      "adult"
+    ]
+  },
+  {
+    "id": 2,
+    "digest_date": "2026-12-05",
+    "source": "google_news:L'Officiel Philippines",
+    "source_id": "135c933ef91954ca",
+    "original_title": "How You Can Manage Your Eczema-Prone Skin with the Right Moisturizer - L'Officiel Philippines",
+    "title_ja": "湿疹肌に適した保湿剤の選び方",
+    "summary_ja": "この記事は、湿疹のある肌に適した保湿剤の選び方について説明しています。肌の乾燥や炎症を防ぐために、自分に合った保湿剤を選ぶことが大切です。魚鱗癬の方にも、皮膚をより良く保つための参考になるかもしれません。適切な保湿剤を使うことで、症状の悪化を防ぎやすくなります。",
+    "category": "ケア・対処法",
+    "relevance_score": 0.75,
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU0tOTG1yMjJiemdRd3pUNlV5Q2lLOEtmSF9KZ1VuSGJ5SVo0ZFhqWTM0eTBHNzJsNVhibll0Y3VDRDVQdGhPbWRVYk5qdFdpSVFSUE1uZHB6TUYyWDdLMFpsb0IwQUpNTThuSk5BdFotMXgwSVRTNGhfMEdjeVJRczBkTUo?oc=5",
+    "published_date": "2026-12-02",
+    "curation_reasoning": "湿疹ケアに関する情報は、魚鱗癬の患者さんにも皮膚の保湿ケアとして役立ちます。",
+    "drugs_json": "[{\"drug_name\": \"保湿剤（Moisturizer）\", \"ingredients\": \"成分は記事で特定されていません\", \"description\": \"肌の乾燥を防ぎ、保湿を維持するための製品です。\"}]",
+    "patient_insight": "湿疹や魚鱗癬のケアに関心のある方向けの記事です。どの保湿剤が最適か、主治医に相談して選び方を検討してみてください。",
+    "deadline": "",
+    "action_required": 0,
+    "created_at": "2026-12-05 03:31:39",
+    "slug": "d0cb819c930b5ad5",
+    "themes": [
+      "moisturizer"
+    ]
+  },
+  {
+    "id": 3,
+    "digest_date": "2026-12-05",
+    "source": "google_news:Fierce Pharma",
+    "source_id": "a7942ebbce7ea6f0",
+    "original_title": "Incyte, after 1st povorcitinib nod in Europe, takes ph. 3 prurigo nodularis win to FDA - Fierce Pharma",
+    "title_ja": "Incyteがpovorcitinibの第3相試験の成功をFDAに提出",
+    "summary_ja": "この記事では、Incyte社が開発中の薬povorcitinibについて、第3相試験で良好な結果を得たことが紹介されています。この薬は、かゆみを伴う皮膚疾患の治療に使われ、魚鱗癬の患者さんにも将来的に役立つ可能性があります。新しい治療法の開発は、患者さんの生活の質を向上させる希望となります。",
+    "category": "新薬・治療法",
+    "relevance_score": 0.7,
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWHlveXhCTHhLVDYzSzdnVXF4R1ZxMThvWmZhS3liM3h0QWxNZmhzei1KSkg2Y3VqR0t2N1lUZWd1cWVfeTZlZ1ExT1FIdFhjaC1uMVBQaDYxVGJscnhvSFlKaFQyZFBZVVdCVTFGTTdyZjJ1MG43cklzNHM2T3R4ZXNEOGEzLUJ0N3NpMmJZdWp2Tl9VdkJhUWd5dkhJWUxmdm5XQzZjVW5lWmNtSVkxMmViZw?oc=5",
+    "published_date": "2026-12-03",
+    "curation_reasoning": "新しい治療薬は、魚鱗癬に関連する皮膚疾患の症状軽減に役立つ可能性があります。",
+    "drugs_json": "[{\"drug_name\": \"povorcitinib\", \"ingredients\": \"情報なし\", \"description\": \"かゆみを伴う皮膚疾患の治療を目的とした薬です。\"}]",
+    "patient_insight": "成人向けの新しい治療薬の情報です。同様の薬が子ども向けにも開発される可能性があるかどうか、次の診察で主治医に確認してみるとよいでしょう。",
+    "deadline": "",
+    "action_required": 0,
+    "created_at": "2026-12-05 03:31:39",
+    "slug": "33165bacf2d03e5c",
+    "themes": [
+      "itch"
+    ]
+  }
+]
