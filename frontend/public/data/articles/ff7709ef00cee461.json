@@ -1,0 +1,21 @@
+{
+  "id": 1,
+  "digest_date": "2026-12-07",
+  "source": "pubmed",
+  "source_id": "43142603",
+  "original_title": "Early-Stage De-Risking of a Topical JAK Inhibitor Candidate in Healthy Human Skin Explants: Dermal Stability and Pharmacokinetics.",
+  "title_ja": "局所JAK阻害剤候補の初期段階評価：皮膚での安定性と薬物動態研究",
+  "summary_ja": "この研究は、新しいタイプの外用薬であるJAK阻害剤が皮膚にどのように浸透し、安定するかを調べました。これにより炎症性皮膚疾患の新しい治療選択肢が広がる可能性があります。実験では、ヒトの皮膚を使用して薬の浸透と代謝を調べ、現在使われている薬と比較しました。この成果は魚鱗癬のような皮膚疾患の新しい治療法開発に役立つかもしれません。今後、さらなる研究で実際の治療への応用が期待されます。",
+  "category": "研究論文",
+  "relevance_score": 0.8,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43142603/",
+  "published_date": "2026-10-17",
+  "curation_reasoning": "魚鱗癬などの炎症を伴う皮膚疾患に役立つ可能性のあるJAK阻害剤の研究が、患者にとって有用な新しい治療法の開発を示唆しています。",
+  "drugs_json": "[{\"drug_name\": \"ルキソリチニブ（Ruxolitinib クリーム）\", \"ingredients\": \"ルキソリチニブ（ruxolitinib）\", \"description\": \"皮膚の炎症を抑える外用薬\"}]",
+  "patient_insight": "外用JAK阻害剤に関する研究です。今のところ日本では利用できませんが、将来の治療法として注目される可能性があります。次の診察で、こうした新しい薬の進展について主治医に聞いてみてください。",
+  "deadline": "",
+  "action_required": 0,
+  "created_at": "2026-12-07 03:14:54",
+  "slug": "ff7709ef00cee461",
+  "themes": []
+}

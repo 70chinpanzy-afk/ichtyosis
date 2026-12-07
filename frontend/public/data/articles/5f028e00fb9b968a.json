@@ -1,0 +1,23 @@
+{
+  "id": 3,
+  "digest_date": "2026-12-07",
+  "source": "pubmed",
+  "source_id": "43141447",
+  "original_title": "The role of magnesium in the pathogenesis of inflammatory skin diseases: mechanisms, preliminary clinical findings, and research perspectives.",
+  "title_ja": "炎症性皮膚疾患におけるマグネシウムの役割：仕組みと初期の臨床知見",
+  "summary_ja": "この研究は、マグネシウムという重要な栄養素が、皮膚の炎症にどう関与するかを調べています。マグネシウムは体内でエネルギーの生成や信号の伝達、免疫の調整に関係しています。この研究によれば、マグネシウムの不足が、皮膚炎の悪化に関わっている可能性があります。適切なマグネシウム摂取が皮膚の健康に役立つかもしれません。",
+  "category": "研究論文",
+  "relevance_score": 0.7,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43141447/",
+  "published_date": "2026",
+  "curation_reasoning": "マグネシウムの全身的な健康効果に関する研究は、肌の健康を改善する新しいアプローチとして役立つ可能性があります。",
+  "drugs_json": "[]",
+  "patient_insight": "皮膚炎とマグネシウムの関係についての研究です。具体的に試せることはまだありませんが、皮膚の健康維持に役立つ可能性を考慮し、栄養に関する相談がある際は主治医に聞いてみてください。",
+  "deadline": "",
+  "action_required": 0,
+  "created_at": "2026-12-07 03:14:54",
+  "slug": "5f028e00fb9b968a",
+  "themes": [
+    "growth"
+  ]
+}
