@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "digest_date": "2026-12-10",
+    "source": "google_news:日経メディカル",
+    "source_id": "1e39747968041c65",
+    "original_title": "トプシムローション0.05%の基本情報（薬効分類・副作用・添付文書など）｜日経メディカル処方薬事典 - 日経メディカル",
+    "title_ja": "トプシムローションの使い方と注意点",
+    "summary_ja": "トプシムローション0.05%は炎症を抑える強力な薬で、皮膚の症状を改善するために使われます。この薬は特に湿疹や皮膚炎の患者さんに処方されますが、魚鱗癬の患者さんの症状軽減にも役立つ場合があります。使用には副作用のリスクがあるため、医師の指示に従って正しく用いることが重要です。家庭での使用について具体的なアドバイスをもらうために、診察時に医師に相談するのがおすすめです。",
+    "category": "ケア・対処法",
+    "relevance_score": 0.8,
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HVW0wVjRDNV84RHdYdmhwLTlLbEhqYUxnc0xLQl92SllCZTRKRW1qNG9XOWhmWTR5Y1dwYy1VbDVxZ1c5WEpITDZSdlJiTWtJa1lFNHBtRmlDOUhIQW1qWHVONXdnV0tXVXNLRm4wSkJiZVFJY0trSDNoTQ?oc=5",
+    "published_date": "2026-12-07",
+    "curation_reasoning": "トプシムローションは皮膚の炎症を抑える薬で、魚鱗癬の症状管理にも利用されます。具体的な使用方法や副作用についての情報が患者に役立ちます。",
+    "drugs_json": "[{\"drug_name\": \"トプシムローション（Topsym Lotion）\", \"ingredients\": \"クロベタゾールプロピオン酸エステル（clobetasol propionate）\", \"description\": \"皮膚の炎症やかゆみを抑える強力なステロイド外用薬\"}]",
+    "patient_insight": "この情報は皮膚炎に悩む方、特にトプシムローションを使用している方に当てはまります。次の診察で今の症状に適した使用方法を医師に確認しておくと安心です。",
+    "deadline": "",
+    "action_required": 0,
+    "created_at": "2026-12-10 10:17:14",
+    "slug": "8e8cd37a57445f30",
+    "themes": []
+  },
+  {
+    "id": 2,
+    "digest_date": "2026-12-10",
+    "source": "clinical_trials",
+    "source_id": "NCT06073301",
+    "original_title": "Comparison of Treatment With Acellular Fish Skin (AFS) to Acellular Human Cadaver Allograft (AHC) in the Treatment of Necrotizing Fasciitis (NF)",
+    "title_ja": "壊死性筋膜炎の治療における魚皮移植材とヒト死体アログラフトの比較",
+    "summary_ja": "この研究は、命に関わる重い皮膚感染症である壊死性筋膜炎の治療において、魚の皮膚を用いた移植材と従来のヒトの死体を用いた移植材を比較しています。研究は中止されましたが、より効果的な治療法の可能性を探ることが目的です。魚鱗癬患者にとっては、魚の皮膚を利用する新しい医療材料の可能性があるため、興味深い内容です。将来的に皮膚障害の治療に活かせる知見が含まれています。",
+    "category": "研究論文",
+    "relevance_score": 0.5,
+    "url": "https://clinicaltrials.gov/study/NCT06073301",
+    "published_date": "2026-11-13",
+    "curation_reasoning": "壊死性筋膜炎の治療において、魚の皮膚を医療材料として使用する点が魚鱗癬患者にとっても興味深い情報であり、今後の治療法に結びつく可能性があるため。",
+    "drugs_json": "[]",
+    "patient_insight": "成人が対象で、日本ではまだ使用されていません。魚の皮膚を用いた治療材の可能性について次の診察で主治医に確認するとよいでしょう。",
+    "deadline": "",
+    "action_required": 0,
+    "created_at": "2026-12-10 10:17:14",
+    "slug": "90fde6979a6a29c6",
+    "themes": [
+      "infection"
+    ]
+  }
+]
