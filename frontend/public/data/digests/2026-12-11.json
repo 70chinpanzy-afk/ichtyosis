@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "digest_date": "2026-12-11",
+    "source": "google_news:Dealroom",
+    "source_id": "5a1e6e1896cf16b5",
+    "original_title": "DEBRA Research backs BioMendics' Phase 2 rare-skin-disease drug - Dealroom",
+    "title_ja": "珍しい皮膚疾患薬の開発を支援するニュース",
+    "summary_ja": "DEBRA Researchが、BioMendics社の新しい皮膚疾患向けの薬「TolaSure」の開発を支援しています。「TolaSure」は、mTORという体内の成分を抑えることで、皮膚の異常を改善することが期待されているクリームです。この薬はまだ試験段階ですが、これからの治療法の可能性として注目されています。魚鱗癬治療の新しい選択肢になるかもしれません。",
+    "category": "新薬・治療法",
+    "relevance_score": 0.8,
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjlEYWE5YTJ5VHdOOTljNGY4WllOUVFYZnpYSURjbE9SeFl6ZkFpZ2E3ZFlZcGNmY0pxRnhpTUljYzA1TVpzbUxUak1hcVdFUGFQZkpkM1dDSWZGR1FnV3FZcVNxd0lqTmtGVS1ydmNYVnhZdmtiZzZYVUEwWTV0M1RtaThCX1o3YUw3MHY1OU1QdUhCbTJ0MFJZVF8?oc=5",
+    "published_date": "2026-12-10",
+    "curation_reasoning": "新しい治療法の開発支援は、魚鱗癬の患者さんにとって未来の治療選択肢を広げる可能性を示しているため。",
+    "drugs_json": "[{\"drug_name\": \"トラスール（TolaSure）\", \"ingredients\": \"mTOR阻害剤\", \"description\": \"皮膚の異常を改善するクリーム\"}]",
+    "patient_insight": "まだ開発中の薬ですが、将来的には魚鱗癬の新しい治療選択肢になり得る話です。試験結果がどうなるか注目していくと良いでしょう。",
+    "deadline": "",
+    "action_required": 0,
+    "created_at": "2026-12-11 11:30:31",
+    "slug": "b5366d26683d2b06",
+    "themes": []
+  },
+  {
+    "id": 2,
+    "digest_date": "2026-12-11",
+    "source": "google_news:Medical Daily",
+    "source_id": "e1d9ca0bb61c7cfb",
+    "original_title": "Doctors filmed a newborn with harlequin ichthyosis to show health workers how the rigid skin can restrict breathing",
+    "title_ja": "ハーリングロン魚鱗癬の新生児の呼吸への影響を医療者に伝える映像",
+    "summary_ja": "このニュースでは、非常に稀な皮膚疾患であるハーリングロン魚鱗癬を持つ赤ちゃんを撮影し、医療従事者にその症状がどのようにして呼吸を制限するかを伝えています。この疾患は、生まれたばかりの赤ちゃんに厚く硬い皮膚をもたらし、呼吸に支障をきたします。映像は、医療の現場での理解を深め、適切なケアを促進するために使用されます。魚鱗癬に関わる医療者の知識を増やすことができ、特に診断や治療初期における適切な対応が期待されます。",
+    "category": "ニュース",
+    "relevance_score": 0.8,
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX0ZlSHNqR25uR0FnMUhNc2xqdlNSWWJSZDgzeWhsRUpsZzNqR2FnXzdVXzdyNlktQWtJcjRmZ3Zac2I1WGR0dGF3Q0NoUTNyeTFESHh0M0l5V3B5WXl3bGNwTFltTkM1UEJHQVFvSHVwQUFOSFFqbUJtek1qQlF2dXhxSl9LU3Q5X1VpTlpONXA?oc=5",
+    "published_date": "2026-12-11",
+    "curation_reasoning": "ハーリングロン魚鱗癬の具体的な症状理解を助ける医療教育資料であり、類似症状を持つ患者のケア改善に役立つ情報です。",
+    "drugs_json": "[]",
+    "patient_insight": "ハーリングロン魚鱗癬の乳児が対象です。この情報を基に、次回の診察時に主治医に具体的な呼吸管理方針を確認してみるとよいでしょう。",
+    "deadline": "",
+    "action_required": 0,
+    "created_at": "2026-12-11 11:30:31",
+    "slug": "7963cb65f3c80c7a",
+    "themes": [
+      "newborn"
+    ]
+  },
+  {
+    "id": 3,
+    "digest_date": "2026-12-11",
+    "source": "pubmed",
+    "source_id": "43151517",
+    "original_title": "A phase 4 prospective, multi-center, post-marketing, observational study to evaluate the safety of upadacitinib in Chinese adolescent and adult patients with moderate-to-severe atopic dermatitis: a 52-week interim analysis.",
+    "title_ja": "新しい皮膚炎治療薬アップダシチニブの安全性を評価する試験",
+    "summary_ja": "アップダシチニブという薬がアトピー性皮膚炎の患者さんにどのくらい安全に使えるかを評価した試験の途中結果が出ました。この試験では、200人の患者さん（ティーンエイジャーと大人）が参加し、感染症の発生などの安全性について調べられました。魚鱗癬にも類似の症状を持つため、この薬の情報は患者さんにとっても重要です。治療の選択肢として、効果と安全性のバランスを主治医と相談すると良いでしょう。",
+    "category": "関連疾患からの知見",
+    "relevance_score": 0.7,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151517/",
+    "published_date": "2026",
+    "curation_reasoning": "アトピー性皮膚炎治療薬の安全性評価は、類似した症状を持つ魚鱗癬患者にも治療法として役立つ可能性があるため。",
+    "drugs_json": "[{\"drug_name\": \"アップダシチニブ（Upadacitinib）\", \"ingredients\": \"アップダシチニブ（upadacitinib）\", \"description\": \"体内で炎症を引き起こす信号をブロックする飲み薬\"}]",
+    "patient_insight": "ティーンエイジャーと大人が対象の試験です。アップダシチニブのような薬は魚鱗癬にも応用できるか、主治医に確認してみると良いでしょう。",
+    "deadline": "",
+    "action_required": 0,
+    "created_at": "2026-12-11 11:30:31",
+    "slug": "e65e2da88fcf034f",
+    "themes": [
+      "infection"
+    ]
+  },
+  {
+    "id": 4,
+    "digest_date": "2026-12-11",
+    "source": "youtube:Nyon Derma",
+    "source_id": "a1807ee4ec1bc4ef",
+    "original_title": "How to treat extremely dry skin. Fish-scale (ichthyosis) skin.",
+    "title_ja": "極度に乾燥した魚鱗肌のケア方法",
+    "summary_ja": "このYouTube動画では、魚鱗癬による極端な皮膚乾燥に対するケア方法を紹介しています。具体的には、保湿の重要性や、どのような成分を含んだ製品が有効かについて説明されています。特に角質が厚い部分のケアや、日常生活での注意点が解説されています。身近なケア方法を知ることで、患者やその家族が日常生活の中で簡単に試せる方法を得られます。",
+    "category": "ケア・対処法",
+    "relevance_score": 0.6,
+    "url": "https://www.youtube.com/watch?v=Xxm88TASp1Y",
+    "published_date": "2026-11-23",
+    "curation_reasoning": "魚鱗癬患者が日常で利用できる具体的なケア方法を提供しており、生活の質を向上させる可能性があります。",
+    "drugs_json": "[]",
+    "patient_insight": "魚鱗癬による極度の乾燥に悩む方に役立ちます。動画で紹介された保湿成分を含む製品を取り入れたスキンケアを検討し、主治医に相談してみると良いでしょう。",
+    "deadline": "",
+    "action_required": 0,
+    "created_at": "2026-12-11 11:30:31",
+    "slug": "c1582f9dd4b26105",
+    "themes": [
+      "bathing",
+      "moisturizer"
+    ]
+  }
+]

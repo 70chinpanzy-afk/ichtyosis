@@ -1,0 +1,21 @@
+{
+  "id": 1,
+  "digest_date": "2026-12-11",
+  "source": "google_news:Dealroom",
+  "source_id": "5a1e6e1896cf16b5",
+  "original_title": "DEBRA Research backs BioMendics' Phase 2 rare-skin-disease drug - Dealroom",
+  "title_ja": "珍しい皮膚疾患薬の開発を支援するニュース",
+  "summary_ja": "DEBRA Researchが、BioMendics社の新しい皮膚疾患向けの薬「TolaSure」の開発を支援しています。「TolaSure」は、mTORという体内の成分を抑えることで、皮膚の異常を改善することが期待されているクリームです。この薬はまだ試験段階ですが、これからの治療法の可能性として注目されています。魚鱗癬治療の新しい選択肢になるかもしれません。",
+  "category": "新薬・治療法",
+  "relevance_score": 0.8,
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjlEYWE5YTJ5VHdOOTljNGY4WllOUVFYZnpYSURjbE9SeFl6ZkFpZ2E3ZFlZcGNmY0pxRnhpTUljYzA1TVpzbUxUak1hcVdFUGFQZkpkM1dDSWZGR1FnV3FZcVNxd0lqTmtGVS1ydmNYVnhZdmtiZzZYVUEwWTV0M1RtaThCX1o3YUw3MHY1OU1QdUhCbTJ0MFJZVF8?oc=5",
+  "published_date": "2026-12-10",
+  "curation_reasoning": "新しい治療法の開発支援は、魚鱗癬の患者さんにとって未来の治療選択肢を広げる可能性を示しているため。",
+  "drugs_json": "[{\"drug_name\": \"トラスール（TolaSure）\", \"ingredients\": \"mTOR阻害剤\", \"description\": \"皮膚の異常を改善するクリーム\"}]",
+  "patient_insight": "まだ開発中の薬ですが、将来的には魚鱗癬の新しい治療選択肢になり得る話です。試験結果がどうなるか注目していくと良いでしょう。",
+  "deadline": "",
+  "action_required": 0,
+  "created_at": "2026-12-11 11:30:31",
+  "slug": "b5366d26683d2b06",
+  "themes": []
+}

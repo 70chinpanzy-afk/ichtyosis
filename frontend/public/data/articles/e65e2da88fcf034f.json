@@ -1,0 +1,23 @@
+{
+  "id": 3,
+  "digest_date": "2026-12-11",
+  "source": "pubmed",
+  "source_id": "43151517",
+  "original_title": "A phase 4 prospective, multi-center, post-marketing, observational study to evaluate the safety of upadacitinib in Chinese adolescent and adult patients with moderate-to-severe atopic dermatitis: a 52-week interim analysis.",
+  "title_ja": "新しい皮膚炎治療薬アップダシチニブの安全性を評価する試験",
+  "summary_ja": "アップダシチニブという薬がアトピー性皮膚炎の患者さんにどのくらい安全に使えるかを評価した試験の途中結果が出ました。この試験では、200人の患者さん（ティーンエイジャーと大人）が参加し、感染症の発生などの安全性について調べられました。魚鱗癬にも類似の症状を持つため、この薬の情報は患者さんにとっても重要です。治療の選択肢として、効果と安全性のバランスを主治医と相談すると良いでしょう。",
+  "category": "関連疾患からの知見",
+  "relevance_score": 0.7,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43151517/",
+  "published_date": "2026",
+  "curation_reasoning": "アトピー性皮膚炎治療薬の安全性評価は、類似した症状を持つ魚鱗癬患者にも治療法として役立つ可能性があるため。",
+  "drugs_json": "[{\"drug_name\": \"アップダシチニブ（Upadacitinib）\", \"ingredients\": \"アップダシチニブ（upadacitinib）\", \"description\": \"体内で炎症を引き起こす信号をブロックする飲み薬\"}]",
+  "patient_insight": "ティーンエイジャーと大人が対象の試験です。アップダシチニブのような薬は魚鱗癬にも応用できるか、主治医に確認してみると良いでしょう。",
+  "deadline": "",
+  "action_required": 0,
+  "created_at": "2026-12-11 11:30:31",
+  "slug": "e65e2da88fcf034f",
+  "themes": [
+    "infection"
+  ]
+}

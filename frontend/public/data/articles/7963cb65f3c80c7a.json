@@ -1,0 +1,23 @@
+{
+  "id": 2,
+  "digest_date": "2026-12-11",
+  "source": "google_news:Medical Daily",
+  "source_id": "e1d9ca0bb61c7cfb",
+  "original_title": "Doctors filmed a newborn with harlequin ichthyosis to show health workers how the rigid skin can restrict breathing",
+  "title_ja": "ハーリングロン魚鱗癬の新生児の呼吸への影響を医療者に伝える映像",
+  "summary_ja": "このニュースでは、非常に稀な皮膚疾患であるハーリングロン魚鱗癬を持つ赤ちゃんを撮影し、医療従事者にその症状がどのようにして呼吸を制限するかを伝えています。この疾患は、生まれたばかりの赤ちゃんに厚く硬い皮膚をもたらし、呼吸に支障をきたします。映像は、医療の現場での理解を深め、適切なケアを促進するために使用されます。魚鱗癬に関わる医療者の知識を増やすことができ、特に診断や治療初期における適切な対応が期待されます。",
+  "category": "ニュース",
+  "relevance_score": 0.8,
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX0ZlSHNqR25uR0FnMUhNc2xqdlNSWWJSZDgzeWhsRUpsZzNqR2FnXzdVXzdyNlktQWtJcjRmZ3Zac2I1WGR0dGF3Q0NoUTNyeTFESHh0M0l5V3B5WXl3bGNwTFltTkM1UEJHQVFvSHVwQUFOSFFqbUJtek1qQlF2dXhxSl9LU3Q5X1VpTlpONXA?oc=5",
+  "published_date": "2026-12-11",
+  "curation_reasoning": "ハーリングロン魚鱗癬の具体的な症状理解を助ける医療教育資料であり、類似症状を持つ患者のケア改善に役立つ情報です。",
+  "drugs_json": "[]",
+  "patient_insight": "ハーリングロン魚鱗癬の乳児が対象です。この情報を基に、次回の診察時に主治医に具体的な呼吸管理方針を確認してみるとよいでしょう。",
+  "deadline": "",
+  "action_required": 0,
+  "created_at": "2026-12-11 11:30:31",
+  "slug": "7963cb65f3c80c7a",
+  "themes": [
+    "newborn"
+  ]
+}
