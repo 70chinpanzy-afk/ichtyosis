@@ -1,0 +1,21 @@
+{
+  "id": 1,
+  "digest_date": "2026-12-14",
+  "source": "pubmed",
+  "source_id": "43176432",
+  "original_title": "Flavonoids and Specialized Pro-Resolving Mediators as Anti-Inflammatory Scaffolds for Atopic Dermatitis: Divergent Target Engagement and Implications for Rational Drug Design.",
+  "title_ja": "アトピー性皮膚炎の新しい治療法: フラボノイドと抗炎症性化合物の可能性",
+  "summary_ja": "この研究では、アトピー性皮膚炎の炎症を抑える新しい方法として、フラボノイドと特別な抗炎症化合物の働きについて探ります。これらの成分がどのように体内の炎症反応を調整するのかを解説しています。これらの知見は、魚鱗癬にも応用可能な新薬の開発につながる可能性があります。このような研究が進むことで、皮膚の障害を抱える方々にとって新しい治療法が増えることが期待されています。",
+  "category": "研究論文",
+  "relevance_score": 0.7,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43176432/",
+  "published_date": "2026 Dec 04",
+  "curation_reasoning": "この研究は、アトピー性皮膚炎の炎症を抑える新しい成分を探求しており、魚鱗癬の治療にも応用できる可能性があるため。",
+  "drugs_json": "[]",
+  "patient_insight": "類似疾患の治療薬の話です。新しい成分が魚鱗癬に使えるか、主治医に聞いてみると良いでしょう。",
+  "deadline": "",
+  "action_required": 0,
+  "created_at": "2026-12-14 09:57:12",
+  "slug": "e0d5a49a51f71999",
+  "themes": []
+}
