@@ -12,7 +12,7 @@
   {
     "key": "bathing",
     "label": "入浴・角質ケア",
-    "count": 23
+    "count": 22
   },
   {
     "key": "eye",
@@ -62,7 +62,7 @@
   {
     "key": "support",
     "label": "医療費・制度・手続き",
-    "count": 35
+    "count": 34
   },
   {
     "key": "travel",
@@ -72,6 +72,6 @@
   {
     "key": "adult",
     "label": "おとな・仕事・妊娠",
-    "count": 16
+    "count": 17
   }
 ]

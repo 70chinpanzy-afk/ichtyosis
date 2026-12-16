@@ -1,0 +1,23 @@
+{
+  "id": 2,
+  "digest_date": "2026-12-16",
+  "source": "patient_org:FIRST",
+  "source_id": "608da8161643285c",
+  "original_title": "[FIRST] FDA Makes Changes to iPLEDGE Program for People Taking Isotretinoin",
+  "title_ja": "イソトレチノイン服用中の方へのiPLEDGEプログラム変更：柔軟性向上へ",
+  "summary_ja": "アメリカで、イソトレチノインを服用中の人々に対するiPLEDGEプログラムが変更されました。新しいルールにより、妊娠検査の柔軟性が増し、治療に伴う書類作業や遅延が減少します。このような変更は、皮膚疾患を抱える患者にとって、治療を進める上でのストレスを軽減する可能性があります。特に魚鱗癬に関連する肌の問題でイソトレチノインを使用する患者にとって、有意義な改善です。",
+  "category": "ニュース",
+  "relevance_score": 0.6,
+  "url": "https://firstskinfoundation.org/news-articles/fda-makes-changes-to-ipledge-program/",
+  "published_date": "2026-12-14",
+  "curation_reasoning": "魚鱗癬関連の患者団体からの情報で、イソトレチノイン使用者へのプログラム改善が患者さんの負担軽減に繋がります。",
+  "drugs_json": "[{\"drug_name\": \"イソトレチノイン（Isotretinoin）\", \"ingredients\": \"イソトレチノイン（isotretinoin）\", \"description\": \"皮膚の細胞の成長を正常化し、皮脂の分泌を減少させる薬\"}]",
+  "patient_insight": "アメリカでの話です。イソトレチノインを使用している場合、プログラムの変更が適用されるかどうかを主治医に確認すると良いでしょう。",
+  "deadline": "",
+  "action_required": 0,
+  "created_at": "2026-12-16 09:46:24",
+  "slug": "9ed9fdefc1f6f647",
+  "themes": [
+    "adult"
+  ]
+}
