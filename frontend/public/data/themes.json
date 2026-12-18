@@ -12,7 +12,7 @@
   {
     "key": "bathing",
     "label": "入浴・角質ケア",
-    "count": 23
+    "count": 24
   },
   {
     "key": "eye",
@@ -32,12 +32,12 @@
   {
     "key": "itch",
     "label": "かゆみ・睡眠",
-    "count": 57
+    "count": 58
   },
   {
     "key": "moisturizer",
     "label": "保湿剤の選び方と量",
-    "count": 126
+    "count": 128
   },
   {
     "key": "clothing",
@@ -47,7 +47,7 @@
   {
     "key": "newborn",
     "label": "新生児・乳児期",
-    "count": 40
+    "count": 41
   },
   {
     "key": "growth",
@@ -62,7 +62,7 @@
   {
     "key": "support",
     "label": "医療費・制度・手続き",
-    "count": 35
+    "count": 36
   },
   {
     "key": "travel",
