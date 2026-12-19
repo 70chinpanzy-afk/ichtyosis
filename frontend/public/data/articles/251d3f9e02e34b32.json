@@ -1,0 +1,21 @@
+{
+  "id": 4,
+  "digest_date": "2026-12-19",
+  "source": "pubmed",
+  "source_id": "43193441",
+  "original_title": "Delgocitinib cream 20 mg/g for moderate to severe chronic hand eczema: outcomes over 16 weeks by prior systemic therapy exposure.",
+  "title_ja": "デルゴシチニブクリームの効果: 中等度から重度の慢性手湿疹における16週間の効果",
+  "summary_ja": "この研究は、デルゴシチニブという新しいクリームの効果を調査したものです。このクリームは、炎症を起こす体内の信号をブロックする薬（JAK阻害薬）で、皮膚の炎症を和らげます。中等度から重度の慢性手湿疹のある患者に16週間使用した結果、症状が大幅に改善されました。このような新しい治療法は、魚鱗癬患者にも有効である可能性があります。",
+  "category": "研究論文",
+  "relevance_score": 0.7,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43193441/",
+  "published_date": "2026 Dec 16",
+  "curation_reasoning": "デルゴシチニブは炎症に対する効果を持つ薬であり、魚鱗癬にも応用可能性があります。",
+  "drugs_json": "[{\"drug_name\": \"デルゴシチニブクリーム（Delgocitinib Cream）\", \"ingredients\": \"デルゴシチニブ（delgocitinib）\", \"description\": \"炎症を引き起こす体内の信号をブロックする非ステロイド系の塗り薬\"}]",
+  "patient_insight": "中等度から重度の慢性手湿疹の方に関係する研究です。デルゴシチニブという新しい炎症を抑える薬について、主治医に治療の選択肢として聞いてみる価値があります。",
+  "deadline": "",
+  "action_required": 0,
+  "created_at": "2026-12-19 01:09:09",
+  "slug": "251d3f9e02e34b32",
+  "themes": []
+}
