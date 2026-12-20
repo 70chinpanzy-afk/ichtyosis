@@ -1,0 +1,21 @@
+{
+  "id": 2,
+  "digest_date": "2026-12-20",
+  "source": "pubmed",
+  "source_id": "43193369",
+  "original_title": "Patient and caregiver-reported reasons for atopic dermatitis prescription treatment discontinuation.",
+  "title_ja": "アトピー性皮膚炎の治療中止理由を患者と介護者が報告",
+  "summary_ja": "アトピー性皮膚炎の治療を中止した理由についての調査です。調査は成人患者や子供の親御さんを対象に行われ、薬の副作用や効果が乏しいといった理由で治療を中止したことが報告されました。特にステロイドやバイオ医薬品の中止が多かったです。この情報は、魚鱗癬の患者さんにとっても、治療の選択や変更を考える上で参考になるかもしれません。",
+  "category": "関連疾患からの知見",
+  "relevance_score": 0.7,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43193369/",
+  "published_date": "2026 Dec 16",
+  "curation_reasoning": "治療の副作用や効果の限界について知ることは、魚鱗癬患者が治療を選択する際の参考になります。",
+  "drugs_json": "[{\"drug_name\": \"ステロイド（Steroids）\", \"ingredients\": \"\", \"description\": \"皮膚の炎症を抑える薬です。\"}, {\"drug_name\": \"バイオ医薬品（Biologics）\", \"ingredients\": \"\", \"description\": \"生物学的手法で製造される薬で、特定の炎症に対して働きます。\"}]",
+  "patient_insight": "アトピー性皮膚炎の治療経験がある方が対象です。治療を検討する際は、家族や主治医と相談して副作用や効果を具体的に確認してみてください。",
+  "deadline": "",
+  "action_required": 0,
+  "created_at": "2026-12-20 00:41:20",
+  "slug": "39a0a065c8fa65db",
+  "themes": []
+}
