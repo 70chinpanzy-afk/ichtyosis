@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "digest_date": "2026-12-24",
+    "source": "google_news:Patient Care Online",
+    "source_id": "2ab32ea75694c851",
+    "original_title": "Eczema Pathophysiology: Skin Barrier and Type 2 Inflammation Explained - Patient Care Online",
+    "title_ja": "湿疹の原因と皮膚のバリア機能について",
+    "summary_ja": "この記事では、湿疹の原因として知られる「皮膚のバリア障害」と「タイプ2炎症」について解説しています。皮膚バリアが弱いと、外部からの刺激物やアレルゲンが侵入しやすくなるため、炎症が起こりやすくなります。魚鱗癬でもこのバリア機能が問題となるため、同様の仕組みを持つ病気の理解に役立ちます。",
+    "category": "関連疾患からの知見",
+    "relevance_score": 0.7,
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXlfSDg4ZmtNZG9ORGpwTlc4Z3pTdXZRX09SNTkyNEc0eThydlZYZ2RtZU1yVWoyZGkyQ2dYSDJlZzg2NHZZYV92azRGaFNVb003NkVnWVYzWmZ2dHNTSFhOU0JXVnVWMVI1eXlYNWJKekRuVFd5RmRGOGwwaGlreV9ZblY4V2NJSU9kcERUY2hPRXNiU0FJXzlHekxONmlBaDVCOWU0bnNhRl9J?oc=5",
+    "published_date": "2026-12-23",
+    "curation_reasoning": "皮膚バリアと炎症の理解は、魚鱗癬を含むさまざまな皮膚疾患の治療に役立つため、患者さんにとって価値のある情報です。",
+    "drugs_json": "[]",
+    "patient_insight": "この記事は湿疹についての解説ですが、魚鱗癬の患者さんにも関係する皮膚のバリア機能の話です。皮膚のケアに活かせるため、主治医とご自身のスキンケア方法について相談するきっかけにしてください。",
+    "deadline": "",
+    "action_required": 0,
+    "created_at": "2026-12-24 02:22:01",
+    "slug": "e1f96d78ab86b7da",
+    "themes": []
+  },
+  {
+    "id": 2,
+    "digest_date": "2026-12-24",
+    "source": "pubmed",
+    "source_id": "43200583",
+    "original_title": "Efficacy and Safety of Atinvicitinib for the Treatment of Canine Allergic Dermatitis: A 28-Day Placebo-Controlled Study.",
+    "title_ja": "犬のアレルギー性皮膚炎に対する新薬の効果と安全性の研究",
+    "summary_ja": "この研究は、犬のアレルギー性皮膚炎に対する新しい薬、アティンビシチニブの効果を調べました。この薬はJAK1という特定のタンパク質を選択的にブロックします。研究では、この薬を服用した犬が、かゆみが大幅に軽減されることがわかりました。魚鱗癬で見られる炎症にも関連があるため、今後の人での応用が期待されます。ただし、現在は犬のみの研究結果です。",
+    "category": "関連疾患からの知見",
+    "relevance_score": 0.5,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200583/",
+    "published_date": "2026-12-16",
+    "curation_reasoning": "異なる動物モデルでのJAK阻害薬の研究であり、魚鱗癬の炎症治療へも応用の可能性があるため有益です。",
+    "drugs_json": "[{\"drug_name\": \"アティンビシチニブ（Atinvicitinib）\", \"ingredients\": \"アティンビシチニブ（atinvicitinib）\", \"description\": \"JAK1という特定のタンパク質をブロックすることで炎症を抑える薬\"}]",
+    "patient_insight": "この研究は犬を対象としており、人間への直接的な適用はまだです。ただし、炎症を抑える新しい方法として興味深いので、将来の人への応用の可能性について医師に確認すると良いでしょう。",
+    "deadline": "",
+    "action_required": 0,
+    "created_at": "2026-12-24 02:22:01",
+    "slug": "99ae8687b81894ff",
+    "themes": [
+      "itch"
+    ]
+  }
+]
