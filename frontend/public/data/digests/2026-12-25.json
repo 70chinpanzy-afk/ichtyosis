@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "digest_date": "2026-12-25",
+    "source": "pubmed",
+    "source_id": "43235778",
+    "original_title": "Skin Lipid Alterations in Atopic Dermatitis and the Therapeutic Potential of Microalgae-Derived Bioactive Lipids.",
+    "title_ja": "アトピー性皮膚炎の皮膚脂質の変化と微細藻類由来の脂質の治療可能性",
+    "summary_ja": "この研究は、アトピー性皮膚炎で皮膚のバリアを壊す原因となる脂質の変化についてのものです。アトピー性皮膚炎では、皮膚の脂質の組成が変わり、炎症やバリア機能の障害を引き起こします。この研究では、微細藻類から得られる新しいタイプの脂質がバリアを修復する可能性が説明されています。魚鱗癬の患者さんにとっても、類似の脂質バランスの問題を改善できる可能性があり、日常ケアに役立つかもしれません。今後はこれらの脂質が具体的にどのように使用されるのか、さらなる研究が待たれます。",
+    "category": "関連疾患からの知見",
+    "relevance_score": 0.7,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235778/",
+    "published_date": "2026 Dec",
+    "curation_reasoning": "アトピー性皮膚炎の研究が魚鱗癬にも影響を与える可能性があるため、魚鱗癬の患者さんにとって間接的な有用性があります。",
+    "drugs_json": "[]",
+    "patient_insight": "成人向けの内容です。微細藻類由来の脂質が魚鱗癬のケアに使えるか、主治医に相談するとよいでしょう。",
+    "deadline": "",
+    "action_required": 0,
+    "created_at": "2026-12-25 02:21:22",
+    "slug": "3ac62510d2811760",
+    "themes": []
+  }
+]
