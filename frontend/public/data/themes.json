@@ -2,7 +2,7 @@
   {
     "key": "heat",
     "label": "夏の汗・体温調節",
-    "count": 14
+    "count": 15
   },
   {
     "key": "school",
@@ -27,7 +27,7 @@
   {
     "key": "infection",
     "label": "感染・とびひ",
-    "count": 21
+    "count": 22
   },
   {
     "key": "itch",
@@ -47,7 +47,7 @@
   {
     "key": "newborn",
     "label": "新生児・乳児期",
-    "count": 42
+    "count": 43
   },
   {
     "key": "growth",

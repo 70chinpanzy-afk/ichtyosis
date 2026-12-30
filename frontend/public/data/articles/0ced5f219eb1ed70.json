@@ -1,0 +1,21 @@
+{
+  "id": 1,
+  "digest_date": "2026-12-30",
+  "source": "patient_org:FIRST",
+  "source_id": "0e6fd13a1bc9b7f4",
+  "original_title": "[FIRST] Understanding the Genetic Connection Between X-linked Ichthyosis and Other Conditions",
+  "title_ja": "X連鎖性魚鱗癬と他の病状の遺伝的関連について",
+  "summary_ja": "この研究は、X連鎖性魚鱗癬という遺伝性の病気と他の病気との関連を探ります。特に遺伝子の変異がどのように他の症状や病気に関連しているかが調査されています。この理解は、魚鱗癬以外の症状に似た問題を抱える患者さんにも影響を与える可能性があります。魚鱗癬の病状をより包括的に理解することで、新しい治療法の開発や適切な診断に役立つでしょう。",
+  "category": "研究論文",
+  "relevance_score": 0.7,
+  "url": "https://firstskinfoundation.org/news-articles/understanding-the-genetic-connection-between-x-linked-ichthyosis-and-other-conditions/",
+  "published_date": "2026-12-29",
+  "curation_reasoning": "X連鎖性魚鱗癬に関する遺伝的理解が深まることで、関連症状を持つ患者さんへの治療法開発の可能性が示唆されているため。",
+  "drugs_json": "[]",
+  "patient_insight": "X連鎖性魚鱗癬とその他の病状との関連についての研究です。今後の診療で、関連する遺伝子検査の有無について主治医に確認してみてください。",
+  "deadline": "",
+  "action_required": 0,
+  "created_at": "2026-12-30 02:35:09",
+  "slug": "0ced5f219eb1ed70",
+  "themes": []
+}
