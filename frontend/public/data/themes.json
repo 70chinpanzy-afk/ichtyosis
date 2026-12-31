@@ -47,7 +47,7 @@
   {
     "key": "newborn",
     "label": "新生児・乳児期",
-    "count": 43
+    "count": 45
   },
   {
     "key": "growth",
@@ -57,7 +57,7 @@
   {
     "key": "mental",
     "label": "見た目・気持ち・まわりの目",
-    "count": 39
+    "count": 40
   },
   {
     "key": "support",
@@ -72,6 +72,6 @@
   {
     "key": "adult",
     "label": "おとな・仕事・妊娠",
-    "count": 17
+    "count": 18
   }
 ]

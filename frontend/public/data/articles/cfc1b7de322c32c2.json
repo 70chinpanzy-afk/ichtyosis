@@ -1,0 +1,24 @@
+{
+  "id": 1,
+  "digest_date": "2026-12-31",
+  "source": "pubmed",
+  "source_id": "43255779",
+  "original_title": "Fatal Harlequin Ichthyosis in a Preterm Neonate Born to Consanguineous Parents: A Rare Case Report.",
+  "title_ja": "早産で生まれた赤ちゃんの致命的なハーレクイン魚鱗癬の症例報告",
+  "summary_ja": "この報告は、非常に珍しい皮膚疾患であるハーレクイン魚鱗癬についてです。35週で早産し、顕著な皮膚の硬化と奇形を伴う赤ちゃんが1時間で亡くなりました。この症例は、早期の妊娠診断、遺伝カウンセリング、専門的な新生児ケアの重要性を示しています。魚鱗癬を持つお子さんの妊娠中の対応や生まれた後のケアの参考になります。",
+  "category": "研究論文",
+  "relevance_score": 0.9,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43255779/",
+  "published_date": "2027 Jan",
+  "curation_reasoning": "ハーレクイン魚鱗癬という極めて重篤な形態の症例報告。早期診断や専門ケアが重要だと伝えることが、魚鱗癬の知識を深めるために役立つ。",
+  "drugs_json": "[]",
+  "patient_insight": "新生児期の魚鱗癬に関する研究です。妊娠前や妊娠中に遺伝カウンセリングを受けることの重要性を主治医に確認すると良いでしょう。",
+  "deadline": "",
+  "action_required": 0,
+  "created_at": "2026-12-31 02:24:08",
+  "slug": "cfc1b7de322c32c2",
+  "themes": [
+    "newborn",
+    "adult"
+  ]
+}
